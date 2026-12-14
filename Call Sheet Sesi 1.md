@@ -25,7 +25,7 @@ Urutan ini disusun untuk **mengejar sisa cahaya matahari**, **memulangkan aktor 
 | No | Nama Lengkap | Peran / Tugas Hari Ini | Jam Hadir Ideal | Status Kehadiran |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **I Gusti Putu Ngurah Diandra Aresta Pramana Putra** | Pemeran **Bagus Muda** (`SC 3`) & **I Bagus Diarsa** (`SC 2, 4, 5`) + bawa **dupa** | **16.00** (Full) | **Wajib Hadir** |
-| 2 | **Ida Bagus Dalem Werda Adnyana (*Gus De*)** | **Naskah & Pengarah (Sutradara)** + bawa **tiket sabung ayam, lukisan ayam, lukisan Bagus–Sari, udeng/destar, selendang, & korek api** | **16.00** (Full) | **Wajib Hadir** |
+| 2 | **Ida Bagus Dalem Werda Adnyana (*Gus De*)** | **Naskah & Pengarah (Sutradara)** + bawa **banyak tiket sabung ayam, lukisan Bagus–Sari, udeng/destar, selendang, & korek api** | **16.00** (Full) | **Wajib Hadir** |
 | 3 | **Pande Gde Januartha Wijanegara** | **Sarana & Prasarana** + bawa **lilin kecil** | **16.00** (Full) | **Wajib Hadir** |
 | 4 | **I Made Oka Jelantik** | Pemeran **Ayah Bagus** (`SC 3`) + **Sarana & Prasarana** | **16.00 – 17.15** | **Wajib Hadir (Sesi Makam)** |
 | 5 | **Ni Kadek Mulianingsih** | **Tata Rias & Busana** + Pemeran **Sari Dewi** (`SC 4 & 5`) + bawa **Keris pusaka** (`SC 2`) | **16.00–17.00 di Makam** *(atau wajib titip keris sebelum `SC 2` jam 17.15!)* | **Wajib Hadir** |
@@ -53,13 +53,13 @@ Urutan ini disusun untuk **mengejar sisa cahaya matahari**, **memulangkan aktor 
 - [ ] **Keris pusaka** *(PIC: **Mulia / Pemeran Sari Dewi** — khusus `SCENE 2`, pastikan sudah ada di Makam sebelum 17.15!)*
 - [ ] **Gundukan tanah menyerupai makam** *(Sikon — menyesuaikan kondisi area makam di lokasi / dibentuk seadanya di tempat, tidak perlu bawa dari rumah)*
 - [ ] **Ayam jantan aduan yang gagah** *(PIC: Sikon — khusus `SCENE 3`)*
-- [ ] **Secarik tiket sabung ayam usang** *(PIC: Gus De — khusus `SCENE 2`)*
+- [ ] **Secarik tiket sabung ayam usang** *(PIC: Gus De — khusus `SCENE 2`, ambil 1 lembar dari stok tiket yang dibawa)*
 - [ ] **Udeng / destar** *(PIC: Gus De — properti/kostum tambahan)*
 - [ ] **Dupa** *(PIC: Diandra — khusus `SCENE 2`)* + **Korek api** *(PIC: Gus De)*
 
 ### B. Lokasi 2 — Halaman, Ruang Tengah, & Dapur Rumah (`SCENE 4` & `SCENE 5`)
 - [ ] **Lukisan Bagus Diarsa & Sari Dewi** *(PIC: Gus De — bersih saat dipegang Sari di awal `SC 4`, diberi debu tipis/sandar miring saat shot akhir `SC 4`)*
-- [ ] **Lukisan ayam aduan** *(PIC: Gus De)* + **selotip / paku / tali** untuk ditempel di dinding
+- [ ] **Banyak tiket sabung ayam usang** *(PIC: Gus De — disebar/berserakan di atas meja dan lantai ruang tengah untuk `SC 4`)*
 - [ ] **Selendang** *(PIC: Gus De — properti/kostum tambahan)*
 - [ ] **Botol minuman keras / tuak kosong** *(PIC: Arta)*
 - [ ] **Kartu sabung ayam yang berserakan** *(PIC: Arta)*
@@ -71,8 +71,7 @@ Urutan ini disusun untuk **mengejar sisa cahaya matahari**, **memulangkan aktor 
 ---
 
 ## 5. Checklist Khusus Bawaan Sutradara (`Gus De`)
-- [ ] **Secarik tiket sabung ayam usang** (`SCENE 2`)
-- [ ] **Lukisan ayam aduan** (`SCENE 4`) + selotip/paku/tali tempel
+- [ ] **Banyak tiket sabung ayam usang** (`SCENE 2` — 1 lembar di makam, sisanya disebar di meja/lantai `SCENE 4`)
 - [ ] **Lukisan Bagus Diarsa & Sari Dewi** (`SCENE 4`)
 - [ ] **Udeng atau destar** *(tambahan props)*
 - [ ] **Selendang** *(tambahan props)*
