@@ -25,10 +25,10 @@ Urutan ini disusun untuk **mengejar sisa cahaya matahari**, **memulangkan aktor 
 | No | Nama Lengkap | Peran / Tugas Hari Ini | Jam Hadir Ideal | Status Kehadiran |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **I Gusti Putu Ngurah Diandra Aresta Pramana Putra** | Pemeran **Bagus Muda** (`SC 3`) & **I Bagus Diarsa** (`SC 2, 4, 5`) + bawa **dupa** | **16.00** (Full) | **Wajib Hadir** |
-| 2 | **Ida Bagus Dalem Werda Adnyana (*Gus De*)** | **Naskah & Pengarah** + bawa **tiket sabung ayam**, **lukisan ayam**, & **lukisan Bagus–Sari** | **16.00** (Full) | **Wajib Hadir** |
+| 2 | **Ida Bagus Dalem Werda Adnyana (*Gus De*)** | **Naskah & Pengarah (Sutradara)** + bawa **tiket sabung ayam, lukisan ayam, lukisan Bagus–Sari, udeng/destar, selendang, & korek api** | **16.00** (Full) | **Wajib Hadir** |
 | 3 | **Pande Gde Januartha Wijanegara** | **Sarana & Prasarana** + bawa **lilin kecil** | **16.00** (Full) | **Wajib Hadir** |
 | 4 | **I Made Oka Jelantik** | Pemeran **Ayah Bagus** (`SC 3`) + **Sarana & Prasarana** | **16.00 – 17.15** | **Wajib Hadir (Sesi Makam)** |
-| 5 | **Ni Kadek Mulianingsih** | **Tata Rias & Busana** + Pemeran **Sari Dewi** (`SC 4 & 5`) | **16.00** *(jika rias di Makam)* atau maks. **18.15** *(di Rumah)* | **Wajib Hadir** |
+| 5 | **Ni Kadek Mulianingsih** | **Tata Rias & Busana** + Pemeran **Sari Dewi** (`SC 4 & 5`) + bawa **Keris pusaka** (`SC 2`) | **16.00–17.00 di Makam** *(atau wajib titip keris sebelum `SC 2` jam 17.15!)* | **Wajib Hadir** |
 | 6 | **Grevilia Vesca** | Pemeran **Bapak Sari Dewi** (`SC 4 Flashback`) | **18.30 – 19.20** | **Wajib Hadir (Awal Sesi Rumah)** |
 | 7 | **I Nyoman Arta Wijaya** | PIC bawa **botol tuak kosong** & **kartu sabung ayam** (`SC 4`) + *Production* | Sebelum **18.45** *(atau titip barang ke Gus De/Pande)* | **Wajib Hadir / Titip Properti** |
 | 8 | **I Putu Veda Hanasta Putra** / **I Made Adhitya Mahardika** | Tim *Production* + figuran **kaki Penagih Utang** (`SC 4 Flashback`) & bantu lokasi | **16.00** atau **18.30** | **Minimal 1–2 orang hadir** |
@@ -50,17 +50,33 @@ Urutan ini disusun untuk **mengejar sisa cahaya matahari**, **memulangkan aktor 
 ## 4. Checklist Properti per Lokasi & PIC
 
 ### A. Lokasi 1 — Area Makam (`SCENE 3` & `SCENE 2`)
+- [ ] **Keris pusaka** *(PIC: **Mulia / Pemeran Sari Dewi** — khusus `SCENE 2`, pastikan sudah ada di Makam sebelum 17.15!)*
 - [ ] **Gundukan tanah menyerupai makam** *(Sikon — menyesuaikan kondisi area makam di lokasi / dibentuk seadanya di tempat, tidak perlu bawa dari rumah)*
 - [ ] **Ayam jantan aduan yang gagah** *(PIC: Sikon — khusus `SCENE 3`)*
 - [ ] **Secarik tiket sabung ayam usang** *(PIC: Gus De — khusus `SCENE 2`)*
-- [ ] **Dupa** *(PIC: Diandra — khusus `SCENE 2`)* + **Korek api**
+- [ ] **Udeng / destar** *(PIC: Gus De — properti/kostum tambahan)*
+- [ ] **Dupa** *(PIC: Diandra — khusus `SCENE 2`)* + **Korek api** *(PIC: Gus De)*
 
 ### B. Lokasi 2 — Halaman, Ruang Tengah, & Dapur Rumah (`SCENE 4` & `SCENE 5`)
 - [ ] **Lukisan Bagus Diarsa & Sari Dewi** *(PIC: Gus De — bersih saat dipegang Sari di awal `SC 4`, diberi debu tipis/sandar miring saat shot akhir `SC 4`)*
 - [ ] **Lukisan ayam aduan** *(PIC: Gus De)* + **selotip / paku / tali** untuk ditempel di dinding
+- [ ] **Selendang** *(PIC: Gus De — properti/kostum tambahan)*
 - [ ] **Botol minuman keras / tuak kosong** *(PIC: Arta)*
 - [ ] **Kartu sabung ayam yang berserakan** *(PIC: Arta)*
-- [ ] **Sebatang lilin kecil yang hampir habis** *(PIC: Pande)* + **piring kecil/tatakan + korek api**
+- [ ] **Sebatang lilin kecil yang hampir habis** *(PIC: Pande)* + **piring kecil/tatakan** + **Korek api** *(PIC: Gus De)*
 - [ ] **Meja kayu reyot & kursi kayu** *(PIC: Sikon di rumah)*
-- [ ] **Tungku dapur kayu bakar, panci kosong, & spatula kayu** *(PIC: Sikon di rumah — khusus `SCENE 5`)* + **pemantik/kayu kecil untuk bara redup tungku**
+- [ ] **Tungku dapur kayu bakar, panci kosong, & spatula kayu** *(PIC: Sikon di rumah — khusus `SCENE 5`)* + **Korek api / pemantik** *(PIC: Gus De)*
 - [ ] **Bungkusan nasi daun** *(opsional, bila ingin disiapkan di dapur untuk kesinambungan ke `SCENE 6`)*
+
+---
+
+## 5. Checklist Khusus Bawaan Sutradara (`Gus De`)
+- [ ] **Secarik tiket sabung ayam usang** (`SCENE 2`)
+- [ ] **Lukisan ayam aduan** (`SCENE 4`) + selotip/paku/tali tempel
+- [ ] **Lukisan Bagus Diarsa & Sari Dewi** (`SCENE 4`)
+- [ ] **Udeng atau destar** *(tambahan props)*
+- [ ] **Selendang** *(tambahan props)*
+- [ ] **Korek api** *(tambahan props — untuk dupa, lilin, & tungku)*
+- [ ] **HP/Printout Naskah `E 3.1` (`Draft Drama ILS 2026.docx`) & `Call Sheet Sesi 1.md`**
+- [ ] **Catatan kecil / pulpen** *(untuk menandai take terbaik & kesinambungan adegan)*
+- [ ] **Powerbank & air minum pribadi** *(berjaga sampai jam 21.00 WITA)*

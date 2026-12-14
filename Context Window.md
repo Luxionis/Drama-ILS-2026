@@ -117,7 +117,7 @@ Jika mengedit `.docx` secara terprogram, **pertahankan struktur XML Word asli** 
 
 ### Belum Dikerjakan (Siap Dilanjutkan di Chat Baru)
 1. **Eksekusi Syuting `E 3.1` (Skema 2 Sesi *Block Shooting*):**
-   - **Sesi 1 (2026-12-14 sore–malam, 16.00–21.00 WITA):** Mengacu ke `Call Sheet Sesi 1.md` (`SCENE 3` Makam → `SCENE 2` Makam → `SCENE 4 Flashback` Halaman Rumah oleh `Grevilia` + 1–2 Penagih Utang → `SCENE 4 Inti` Ruang Tengah → `SCENE 5` Dapur). *(Catatan: Keris ditiadakan dari Call Sheet Sesi 1, gundukan tanah bersifat sikon di lokasi).*
+   - **Sesi 1 (2026-12-14 sore–malam, 16.00–21.00 WITA):** Mengacu ke `Call Sheet Sesi 1.md` (`SCENE 3` Makam → `SCENE 2` Makam → `SCENE 4 Flashback` Halaman Rumah oleh `Grevilia` + 1–2 Penagih Utang → `SCENE 4 Inti` Ruang Tengah → `SCENE 5` Dapur). *(Catatan: `Keris pusaka` dibawa oleh Mulia/Sari Dewi untuk `SCENE 2`, gundukan tanah bersifat sikon di lokasi).*
    - **Sesi 2 (Hari Berikutnya, Sore–Malam):** `SCENE 6` (Pasar Sore Menjelang Petang) → `SCENE 7` (Tepi Pantai Malam Hari).
    - *Non-lokasi:* `SCENE 1` (AI Generated + rekaman *Voice Over* wanita).
 2. **AI Prompt Pack per Scene (Gratis / Kuota Google):** Membuat daftar prompt detail (visual + gerakan kamera + *lighting* + *aspect ratio* 16:9) untuk setiap shot `(AI GENERATED)` dan `(HYBRID AI)` di Episode 1–3 agar gaya visual istana/kostum Bali tetap konsisten.
@@ -136,9 +136,9 @@ Jika mengedit `.docx` secara terprogram, **pertahankan struktur XML Word asli** 
 - **Perangkat Kamera & Audio:** *Belum didata (HP/kamera, tripod/stabilizer, mic clip-on/rekam suara).*
 - **Kostum & Properti yang Sudah Tersedia / Pembagian PIC (`E 3.1`):**
   - `Sikon` (kondisional/lokasi): gundukan makam, ayam jantan aduan, meja & kursi kayu, tungku kayu bakar/panci/spatula, bungkus nasi & koin.
-  - `Gus De` (Ida Bagus Dalem): tiket sabung ayam usang, lukisan ayam aduan, lukisan Bagus Diarsa & Sari Dewi.
+  - `Gus De` (Ida Bagus Dalem): tiket sabung ayam usang, lukisan ayam aduan, lukisan Bagus Diarsa & Sari Dewi, udeng/destar, selendang, korek api.
+  - `Mulia` (Ni Kadek Mulianingsih): keris pusaka (`SCENE 2`), kostum Sari Dewi, & kit tata rias.
   - `Diandra`: dupa. `Bali Aga`: pakaian tradisional masa lalu. `Arta`: botol tuak kosong & kartu sabung ayam. `Pande`: lilin kecil. `AI`: Kakek Pengemis berkamen compang-camping & Ayam Putih Sakti.
-  - **Ditiadakan di Sesi 1:** `Keris pusaka` dihapus dari `Call Sheet Sesi 1.md` (menunggu konfirmasi apakah ikut dihapus dari naskah `E 3.1` `SCENE 2`).
 
 ---
 
@@ -148,3 +148,4 @@ Jika mengedit `.docx` secara terprogram, **pertahankan struktur XML Word asli** 
 - **2026-12-14 (Siang):** Penyesuaian jam adegan `E 3.1` (`SCENE 3` → *Sore Hari*, `SCENE 5` → *Menjelang Subuh*, `SCENE 6` → *Sore Menjelang Petang*) untuk mendukung jadwal syuting 2 sesi *block shooting* (`Sesi 1` hari ini pukul 16.00/17.00–21.15 WITA untuk `SCENE 3, 2, 4, 5`; `Sesi 2` hari berikutnya untuk `SCENE 6 & 7`).
 - **2026-12-14 (Call Sheet):** Pembuatan [Call Sheet Sesi 1.md](file:///c:/Users/Acer/Documents/Universitas%20Udayana/Semester%203/Interpersonal%20and%20Life%20Skill/Drama/Call%20Sheet%20Sesi%201.md) berisi alur shoot tercepat 5 blok (termasuk *flashback* `Grevilia` di awal sesi rumah), daftar hadir personel, daftar pakaian per aktor, dan checklist properti (tanpa alat teknis kamera/lighting/audio).
 - **2026-12-14 (Revisi Call Sheet):** Menghapus `Keris pusaka` dari [Call Sheet Sesi 1.md](file:///c:/Users/Acer/Documents/Universitas%20Udayana/Semester%203/Interpersonal%20and%20Life%20Skill/Drama/Call%20Sheet%20Sesi%201.md) dan memperjelas `Gundukan tanah menyerupai makam` sebagai properti sikon di lokasi.
+- **2026-12-14 (Revisi Call Sheet #2):** Mengembalikan `Keris pusaka` dengan PIC **Mulia (Pemeran Sari Dewi)**, menambahkan properti bawaan Sutradara (`udeng/destar`, `selendang`, `korek api`), serta menambahkan **Checklist Khusus Bawaan Sutradara** di [Call Sheet Sesi 1.md](file:///c:/Users/Acer/Documents/Universitas%20Udayana/Semester%203/Interpersonal%20and%20Life%20Skill/Drama/Call%20Sheet%20Sesi%201.md).
