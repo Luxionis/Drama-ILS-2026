@@ -52,22 +52,22 @@
    - [ ] *Shot 1 (Low-angle):* **Oka** bersimpuh memohon sambil surat tanah dirampas → *“Ampun, Tuanku Raja...”*
    - [ ] *Shot 2 (Medium Raja):* **Arta** angkat cawan, menunjuk dingin → *“Diam!... Seret dia ke barak kerja paksa!”*
    - [ ] *Shot 3 (Medium → Tight CU Patih):* **Gus De** memberi isyarat gagang tombak (*“Angkat dia!”*), lalu **tahan 3 detik tight CU rahang mengeras & tangan mengepal** (muak pada Raja!).
-2. **`E 3.3 SC 2` (`11.30 – 11.55`) — Tantangan Sabung Akbar:**
+2. **`E 3.3 SC 2` (`11.30 – 11.55`) — Tantangan Sabung Akbar:** *(⚠️ Bagus **TANPA keris** — sudah ditahan & disita!)*
    - [ ] *Shot 1 (Medium Raja):* **Arta** tertawa mencemooh → *“Serahkan ayam putihmu dan cium kakiku...”*
-   - [ ] *Shot 2 (Medium Bagus):* **Diandra** berdiri tenang lantang → *“Aku menerima tantanganmu, Tuanku...”*
+   - [ ] *Shot 2 (Medium Bagus):* **Diandra** (**tanpa keris!**) berdiri tenang lantang → *“Aku menerima tantanganmu, Tuanku...”*
    - [ ] *Shot 3 (Insert):* **Pande & Adhitya** mengangguk mantap sambil menyembunyikan gulungan lontar.
    - [ ] *Shot 4 (Raja):* **Arta** mengibaskan tangan → *“Sepakat! Tabuh genderang laga!”*
 3. **`E 3.3 SC 3` (`11.55 – 12.05`) — Raja Murka:**
    - [ ] *Shot 1 (10 detik cukup!):* **Arta** turun undakan dengan garang & **menghunus pedang** menghadap ke depan. *(Potong sebelum ayunan penuh — sisanya AI.)*
-4. **`E 3.3 SC 4` (`12.05 – 12.25`) — Pilihan Termahal & Bukti:**
-   - [ ] *Shot 1 (Medium/CU):* **Diandra** mencabut/menodong pedang ke arah **Arta** (berlutut satu lutut) → menatap bilah → **menjatuhkan pedang ke tanah!**
+4. **`E 3.3 SC 4` (`12.05 – 12.25`) — Pilihan Termahal & Bukti:** *(⚠️ Bagus **TANPA keris** — pakai **pedang Surakrama**!)*
+   - [ ] *Shot 1 (Medium/CU):* **Diandra** (**tanpa keris!**) mencabut/menodong **pedang Raja** ke arah **Arta** (berlutut satu lutut) → menatap bilah → **menjatuhkan pedang ke tanah!**
    - [ ] *Shot 2 (Hero Bagus):* **Diandra** berseru lantang → *“Tidak! Membunuh satu orang tidak akan membebaskan kita...”*
    - [ ] *Shot 3 (Rentangkan tangan):* **Diandra** merentangkan kedua tangan (*transisi melepas Ayam Putih AI*).
-   - [ ] *Shot 4 (Wayan & Ketut):* **Pande** mengangkat gulungan lontar + **Adhitya** mengacungkan catatan pajak palsu (dialog bukti).
-5. **`E 3.3 SC 5` (`12.25 – 12.40`) — Pembalikan Patih Wirawan:**
+   - [ ] *Shot 4 (Wayan & Ketut):* **Pande** mengangkat gulungan **`Catatan Rahasia`** + **Adhitya** mengacungkan lembar terbuka **`Catatan Pajak Palsu`** (dialog bukti).
+5. **`E 3.3 SC 5` (`12.25 – 12.40`) — Pembalikan Patih Wirawan:** *(⚠️ Bagus **TANPA senjata/keris**!)*
    - [ ] *Shot 1 (Raja kalap):* **Arta** bangkit menunjuk tajam → *“Patih Wirawan! Tunggu apa lagi?! Penggal kepala...”*
    - [ ] *Shot 2 (Medium Patih → Reverse):* **Gus De** melangkah berhenti di samping Bagus → menatap bukti → **membalikkan ujung tombak tepat ke leher Arta!**
-   - [ ] *Shot 3 (Patih tegas):* *“Sumpah prajuritku untuk menjaga negeri ini... Lucuti mahkota Surakrama!”*
+   - [ ] *Shot 3 (Patih tegas):* *“Sumpah prajuritku untuk menjaga negeri ini... Lucuti mahkota Surakrama!”* *(pastikan mahkota/udeng Raja mudah dilepas!)*
 
 > **📸 WAJIB `12.40 – 12.45` SEBELUM PULANG:** Foto **Arta (`Raja`)** & **Oka (`Petani Tua`)** *(1 close-up wajah + 1 full-body kostum, horizontal & vertikal)* untuk referensi AI!  
 > **🏁 EARLY WRAP `12.45`:** **Arta & Oka selesai!**
@@ -99,7 +99,7 @@
 1. **`E 3.2 SC 3` (`14.45 – 15.15`) — Ruang Arsip *(Zero Dialogue)*:**
    - [ ] *Shot 1:* **Mulia** merapikan meja + terhenti membaca gulungan lontar → **menyelipkan salinan ke lipatan selendang**.
    - [ ] *Shot 2 (Foley Cue):* **Gus De** berdiri siluet di ambang pintu (tahan 3 detik menatap lurus ke Mulia), lalu berbalik pergi tanpa bicara.
-2. **`E 3.3 SC 1` (`15.15 – 15.45`) — Sel Penjara Bawah Tanah:**
+2. **`E 3.3 SC 1` (`15.15 – 15.45`) — Sel Penjara Bawah Tanah:** *(⚠️ Bagus **TANPA keris**, sudah terantai!)*
    - [ ] *Shot 1:* **Diandra** duduk terantai menunduk → **Gus De** berhenti menghadap ke bawah menyampaikan pesan terakhir Sari (*“Istrimu sudah meninggalkan istana...”*) lalu pergi.
    - [ ] *Shot 2 (Close-Up Emosi Puncak):* **Diandra** diam terpaku → **air mata penyesalan pecah / mata berkaca-kaca** *(tahan 10–15 detik hening buat dipotong setelah suara Batara Siwa & montase flashback AI!)*.
 
@@ -139,7 +139,7 @@
    - [ ] *Shot 1:* **Diandra** merayap waspada memegang keris terhunus.
    - [ ] *Shot 2:* **Gus De** melangkah tegas → *“Hentikan langkahmu, Bagus Diarsa! Jatuhkan kerismu...”*.
    - [ ] *Shot 3 (Aksi 2 Hitungan):* **Diandra** menerjang → **Gus De** menangkis pergelangan tangan dengan tombak/sarung pedang → **Insert keris terpelanting jatuh di lantai batu** *(rekam ulang close-up jatuh di tanah biar dramatis!)*.
-5. **`E 3.2 SC 7` (`19.20 – 19.45`) — Tangga Penjara & Gerbang Akhir *(Zero Dialogue!)*:**
+5. **`E 3.2 SC 7` (`19.20 – 19.45`) — Tangga Penjara & Gerbang Akhir *(Zero Dialogue!)*:** *(⚠️ Keris **sudah jatuh & disita** di `SC 6` — Bagus **TANPA keris**!)*
    - [ ] *Shot 1 (Bagus):* **Diandra** (tangan terantai) menoleh berhenti lama → sorot amarah perlahan luruh menjadi **kesadaran menyayat hati**.
    - [ ] *Shot 2 (Sari Reverse):* **Mulia** membeku di balik pilar/tembok, **air mata jatuh diam**.
    - [ ] *Shot 3 (Exit Sari):* **Mulia** melepas **selendang pelayan**, taruh rapi di bangku/batu, lalu melangkah pergi menjauh tanpa menoleh!
@@ -152,7 +152,7 @@
 
 | No | Nama Lengkap | Peran / Karakter | Jam Aktif | Catatan Khusus |
 | :---: | :--- | :--- | :---: | :--- |
-| 1 | **I Gusti Putu Ngurah Diandra Aresta Pramana Putra** | **Bagus Diarsa** | `11.00 – 19.45` | Full day *(lepas keris di Blok 4!)* |
+| 1 | **I Gusti Putu Ngurah Diandra Aresta Pramana Putra** | **Bagus Diarsa** | `11.00 – 19.45` | Full day *(cek tracker keris di Bagian 4!)* |
 | 2 | **Ida Bagus Dalem Werda Adnyana (*Gus De*)** | **Sutradara** + **Patih Wirawan** | `11.00 – 19.45` | Full day *(pegang checklist & foto ref)* |
 | 3 | **Ni Kadek Mulianingsih** | **Tata Rias** + **Sari Dewi** | `14.30 – 19.45` | *Atau datang `11.00` bila rias Arta/Oka* |
 | 4 | **Pande Gde Januartha Wijanegara** | **Sarpras** + **Wayan** | `11.00 – 14.30` & `18.00 – 18.20` | *Early wrap* malam jam `18.20` |
@@ -167,10 +167,10 @@
 
 | Pemeran | Kostum & Aturan Penting |
 | :--- | :--- |
-| **Diandra** (`Bagus`) | Kaus *off-white* polos + *kamen* batik cokelat-emas + *selendang* putih-hitam + *udeng* batik (**identik `E 3.1`!**)<br>• `Blok 1–3 & 5`: **PAKAI keris** • `Blok 4 (E 3.3 SC 6–7)`: **TANPA keris!** |
+| **Diandra** (`Bagus`) | Kaus *off-white* polos + *kamen* batik cokelat-emas + *selendang* putih-hitam + *udeng* batik (**identik `E 3.1`!**)<br>**Tracker `KERIS PUSAKA` (sinkron `Draft Drama ILS 2026.docx`):**<br>• **✅ PAKAI keris:** `Blok 2` (`E 3.2 SC 2`) • `Blok 5` (`E 3.2 SC 4 & 6` — *terpental jatuh di `SC 6`*)<br>• **❌ LEPAS keris:** `Blok 1` (`E 3.3 SC 2–5` — tahanan tanpa senjata) • `Blok 3` (`E 3.3 SC 1` — di sel) • `Blok 4` (`E 3.3 SC 6–7` — epilog) • `Blok 5` (`E 3.2 SC 7` — sudah disita) |
 | **Mulia** (`Sari Dewi`) | • `Blok 3 & 5 (E 3.2)`: Baju/kebaya pelayan sederhana + *kamen* gelap + **selendang** *(dilepas di `SC 7`)*<br>• `Blok 4 (E 3.3 SC 7)`: Baju tenun/desa sederhana rapi & cerah *(kesan merdeka & damai!)* |
 | **Gus De** (`Patih Wirawan`) | Pakaian gelap/adat prajurit gagah + *udeng* rapi + ikat pinggang tegas |
-| **Arta** (`Raja Surakrama`) | Saput/kain merah-emas megah + *kamen* gelap + mahkota/udeng raja + rias alis & kumis tegas |
+| **Arta** (`Raja Surakrama`) | Saput/kain merah-emas megah + *kamen* gelap + mahkota/udeng raja (**mudah dicopot** untuk `E 3.3 SC 5`) + rias alis & kumis tegas |
 | **Oka** (`Petani Tua`) | Baju/kamen rakyat lusuh + *udeng* sederhana |
 | **Pande & Adhitya** | Pakaian rakyat Bali sederhana (kaus/baju polos, *kamen*, *udeng*) |
 
@@ -183,8 +183,9 @@
 - [ ] **Cawan minum Raja** *(PIC: Arta / Sikon)*
 - [ ] **Pedang properti Raja** *(PIC: Sikon / Gus De — `E 3.3 SC 3–4`)*
 - [ ] **Tombak kayu/bambu cat perak (`1–2` buah)** *(PIC: Gus De / Pande)*
-- [ ] **Gulungan lontar surat tanah / bukti (`2–3` gulung)** *(PIC: Gus De)*
-- [ ] **Catatan pajak/bukti kertas usang** *(PIC: Gus De — untuk Ketut `E 3.3 SC 4`)*
+- [ ] **Gulungan `Surat Tanah 1–3` (sudah di-crop/gunting margin abu-abu)** *(PIC: Gus De — `E 3.2 SC 1`)*
+- [ ] **Cetak `Catatan Rahasia` & `Catatan Pajak Palsu` (min. `2` set cadangan!)** *(PIC: Gus De — `E 3.3 SC 4`)*
+- [ ] **Tali rami / benang merah-hitam** *(opsional bila ketemu — pengikat gulungan)*
 
 ### Blok 2 — Kebun Bambu (`13.30–14.30`)
 - [ ] **1–2 potong batang bambu fisik** *(PIC: Sikon / Pande)*
@@ -197,9 +198,9 @@
 - [ ] **1 lilin kecil + korek api** *(PIC: Pande / Gus De)*
 
 ### Blok 4 — Makam & Balai Tenun (`16.00–17.30`)
-- [ ] **1 lembar tiket sabung ayam usang** *(PIC: Gus De — **dikubur di makam!**)*
+- [ ] **Tiket sabung ayam usang (`min. 2 lembar` — `1` dikubur + `1` cadangan *retake*!)** *(PIC: Gus De — `E 3.3 SC 6`)*
 - [ ] **Lembaran kain tenun desa** *(PIC: Mulia)*
-- [ ] **Cek sebelum take:** Keris Bagus **SUDAH DILEPAS**!
+- [ ] **Cek sebelum take:** Keris Bagus **SUDAH DILEPAS**! *(Juga pastikan lepas di `Blok 1`, `Blok 3`, & `E 3.2 SC 7`!)*
 
 ### Blok 5 — Tembok & Lorong Malam (`18.00–19.45`)
 - [ ] **Gulungan lontar bukti** *(PIC: Gus De — `E 3.2 SC 5A`)*
