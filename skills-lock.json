@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "rea-video": {
+      "commit": "80deb2b46c09242aa3bf20fcd2ba65beb84c0345",
+      "computedHash": "d0c8be1eeb4cd3280e3a1fbbdcc919e959c4d3b5b4c7a2e08b7f30473bcd7e24",
+      "skillPath": "skills/rea-video/SKILL.md",
+      "source": "JuneYaooo/rea-video",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

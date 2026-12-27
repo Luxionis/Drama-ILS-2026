@@ -1,8 +1,11 @@
 # Call Sheet & Packing List — Sesi 1 (`E 3.1`)
 
-**Hari/Tanggal:** Senin, 14 Desember 2026  
-**Target Adegan:** `SCENE 3` → `SCENE 2` → `SCENE 4 (Flashback & Inti)` → `SCENE 5`  
-**Catatan:** Daftar di bawah hanya mencakup **alur syuting tercepat**, **personel**, **pakaian/rias**, dan **properti cerita** *(peralatan teknis kamera, lighting, dan audio menyesuaikan di lokasi)*.
+**Hari/Tanggal:** Senin, 14 Desember 2026 *(Diperbarui: 27 Desember 2026)*  
+**Target Adegan:** `SCENE 1–7` (`E 3.1`)  
+**Status Realisasi (`2026-12-27`):**  
+- ✅ **Live-Action Selesai Di-take:** **`SCENE 2`**, **`SCENE 3`**, dan **`SCENE 5`** (raw footage sudah di workspace).  
+- 🤖 **100% FULL AI GENERATED:** **`SCENE 1` (`Hook 1` — selesai render final ✅)**, **`SCENE 4` (`12/12` start frames + brief ✅)**, **`SCENE 6` (`9/9` start frames + brief ✅)**, dan **`SCENE 7` (`11/11` start frames + brief ✅)**.  
+**Catatan:** Daftar di bawah tetap menyimpan riwayat rencana lapangan awal + status terbaru per adegan.
 
 ---
 
@@ -12,11 +15,13 @@ Urutan ini disusun untuk **mengejar sisa cahaya matahari**, **memulangkan aktor 
 
 | Urutan | Estimasi Jam (WITA) | Lokasi | Scene | Yang *In-Frame* (Akting) | Trik Cepat di Lapangan |
 | :---: | :---: | :--- | :--- | :--- | :--- |
-| **1** | **16.00 – 17.00** | **Area Makam** | **`SCENE 3`** *(Flashback — Sore)* | **Oka** (`Ayah Bagus`) + **Diandra** (`Bagus Muda`) | Ambil dulu tepat jam 16.00 selagi sinar matahari sore masih kuat! Selesai scene ini, **Oka langsung *wrap* (selesai akting)**. |
-| **2** | **17.15 – 18.15** | **Area Makam** | **`SCENE 2`** *(Present — Senja/Malam)* | **Diandra** (`Bagus Dewasa`) | Diandra langsung ganti baju lusuh. Rekam saat *blue hour* (jangan tunggu gelap total) lalu gelapkan sedikit saat editing; berangkat ke Rumah maks. **18.25**. |
-| **3** | **18.45 – 19.20** | **Halaman Rumah** | **`SCENE 4`** *(Flashback Bapak Sari)* | **Grevilia** (`Bapak Sari Dewi`) + **1–2 Penagih Utang** | Ambil duluan begitu tiba di Rumah! Durasi di film hanya ~5–10 detik. Selesai ini, **Grevilia langsung *wrap*** tanpa menunggu adegan panjang ruang tengah. |
-| **4** | **19.20 – 20.20** | **Ruang Tengah Rumah** | **`SCENE 4`** *(Inti — Dini Hari 02.00)* | **Diandra** (`Bagus`) + **Mulia** (`Sari Dewi`) | Rekam 1 *master medium two-shot* utuh dulu untuk seluruh dialog, baru ambil *insert/close-up* (tangan Sari mengusap lukisan, Bagus menunduk, lukisan berdebu di meja). |
-| **5** | **20.20 – 21.00** | **Dapur Rumah** | **`SCENE 5`** *(Menjelang Subuh)* | **Diandra** (`Bagus`) + **Mulia** (`Sari Dewi`) | **Nol ganti kostum** — langsung lanjut pakai baju yang sama dari `SCENE 4`, tinggal pindah ke area tungku dapur. |
+| **1** | **16.00 – 17.00** | **Area Makam** | **`SCENE 3`** *(Flashback — Sore)* | **Oka** (`Ayah Bagus`) + **Diandra** (`Bagus Muda`) | ✅ **Sudah di-take** (stitching CapCut: *flashback 1* masuk, *flashback 2* menyusul). |
+| **2** | **17.15 – 18.15** | **Area Makam** | **`SCENE 2`** *(Present — Senja/Malam)* | **Diandra** (`Bagus Dewasa`) | ✅ **Sudah di-take** (raw footage & master grade `IMG_4219/4220/4223/4226` siap). |
+| **3** | **18.45 – 19.20** | **Halaman Rumah** | **`SCENE 4`** *(Flashback Bapak Sari)* | — *(100% FULL AI)* | 🤖 **FULL AI GENERATED** *(disisipkan di CapCut antara `Klip 7` dan `Klip 8` `SCENE 4`; raw footage `IMG_4233/4238` juga tersedia bila dipakai)*. |
+| **4** | **19.20 – 20.20** | **Ruang Tengah Rumah** | **`SCENE 4`** *(Inti — Dini Hari 02.00)* | — *(100% FULL AI)* | 🤖 **FULL AI GENERATED** (`12/12` start frames + [SCENE_4_GOOGLE_FLOW_BRIEF_FOR_MUSE_AI.md](file:///c:/Users/Acer/Documents/Universitas%20Udayana/Semester%203/Interpersonal%20and%20Life%20Skill/Drama/SCENE_4_GOOGLE_FLOW_BRIEF_FOR_MUSE_AI.md) siap ✅). |
+| **5** | **20.20 – 21.00** | **Dapur Rumah** | **`SCENE 5`** *(Menjelang Subuh)* | **Diandra** (`Bagus`) + **Mulia** (`Sari Dewi`) | ✅ **Sudah di-take** (raw footage sudah ada di workspace). |
+| **6** | — | **Pasar Bancingah (Sore)** | **`SCENE 6`** *(Kakek Pengemis)* | — *(100% FULL AI)* | 🤖 **FULL AI GENERATED** (`9/9` start frames + [SCENE_6_GOOGLE_FLOW_BRIEF_FOR_MUSE_AI.md](file:///c:/Users/Acer/Documents/Universitas%20Udayana/Semester%203/Interpersonal%20and%20Life%20Skill/Drama/SCENE_6_GOOGLE_FLOW_BRIEF_FOR_MUSE_AI.md) siap ✅). |
+| **7** | — | **Tepi Pantai (Malam)** | **`SCENE 7`** *(Batara Siwa & Ayam Putih)* | — *(100% FULL AI)* | 🤖 **FULL AI GENERATED** (`11/11` start frames + [SCENE_7_GOOGLE_FLOW_BRIEF_FOR_MUSE_AI.md](file:///c:/Users/Acer/Documents/Universitas%20Udayana/Semester%203/Interpersonal%20and%20Life%20Skill/Drama/SCENE_7_GOOGLE_FLOW_BRIEF_FOR_MUSE_AI.md) siap ✅). |
 
 ---
 
@@ -49,24 +54,24 @@ Urutan ini disusun untuk **mengejar sisa cahaya matahari**, **memulangkan aktor 
 
 ## 4. Checklist Properti per Lokasi & PIC
 
-### A. Lokasi 1 — Area Makam (`SCENE 3` & `SCENE 2`)
-- [ ] **Keris pusaka** *(PIC: **Mulia / Pemeran Sari Dewi** — khusus `SCENE 2`, pastikan sudah ada di Makam sebelum 17.15!)*
-- [ ] **Gundukan tanah menyerupai makam** *(Sikon — menyesuaikan kondisi area makam di lokasi / dibentuk seadanya di tempat, tidak perlu bawa dari rumah)*
-- [ ] **Ayam jantan aduan yang gagah** *(PIC: Sikon — khusus `SCENE 3`)*
-- [ ] **Secarik tiket sabung ayam usang** *(PIC: Gus De — khusus `SCENE 2`, ambil 1 lembar dari stok tiket yang dibawa)*
-- [ ] **Udeng / destar** *(PIC: Gus De — properti/kostum tambahan)*
-- [ ] **Dupa** *(PIC: Diandra — khusus `SCENE 2`)* + **Korek api** *(PIC: Gus De)*
+### A. Lokasi 1 — Area Makam (`SCENE 3` & `SCENE 2` — ✅ Selesai Di-take)
+- [x] **Keris pusaka** *(PIC: **Mulia / Pemeran Sari Dewi** — khusus `SCENE 2`)*
+- [x] **Gundukan tanah menyerupai makam** *(Sikon — area makam di lokasi)*
+- [x] **Ayam jantan aduan yang gagah** *(PIC: Sikon — khusus `SCENE 3`)*
+- [x] **Secarik tiket sabung ayam usang** *(PIC: Gus De — khusus `SCENE 2`)*
+- [x] **Udeng / destar** *(PIC: Gus De — properti/kostum tambahan)*
+- [x] **Dupa** *(PIC: Diandra — khusus `SCENE 2`)* + **Korek api** *(PIC: Gus De)*
 
-### B. Lokasi 2 — Halaman, Ruang Tengah, & Dapur Rumah (`SCENE 4` & `SCENE 5`)
-- [ ] **Lukisan Bagus Diarsa & Sari Dewi** *(PIC: Gus De — bersih saat dipegang Sari di awal `SC 4`, diberi debu tipis/sandar miring saat shot akhir `SC 4`)*
-- [ ] **Banyak tiket sabung ayam usang** *(PIC: Gus De — disebar/berserakan di atas meja dan lantai ruang tengah untuk `SC 4`)*
-- [ ] **Selendang** *(PIC: Gus De — properti/kostum tambahan)*
-- [ ] **Botol minuman keras / tuak kosong** *(PIC: Arta)*
-- [ ] **Kartu sabung ayam yang berserakan** *(PIC: Arta)*
-- [ ] **Sebatang lilin kecil yang hampir habis** *(PIC: Pande)* + **piring kecil/tatakan** + **Korek api** *(PIC: Gus De)*
-- [ ] **Meja kayu reyot & kursi kayu** *(PIC: Sikon di rumah)*
-- [ ] **Tungku dapur kayu bakar, panci kosong, & spatula kayu** *(PIC: Sikon di rumah — khusus `SCENE 5`)* + **Korek api / pemantik** *(PIC: Gus De)*
-- [ ] **Bungkusan nasi daun** *(opsional, bila ingin disiapkan di dapur untuk kesinambungan ke `SCENE 6`)*
+### B. Lokasi 2 — Halaman, Ruang Tengah, & Dapur Rumah (`SCENE 4` = 🤖 AI, `SCENE 5` = ✅ Selesai Di-take)
+- [ ] **Lukisan Bagus Diarsa & Sari Dewi** *(Dialihkan ke **AI** untuk `SCENE 4`)*
+- [ ] **Banyak tiket sabung ayam usang** *(Dialihkan ke **AI** untuk `SCENE 4`)*
+- [x] **Selendang** *(PIC: Gus De — properti/kostum tambahan)*
+- [ ] **Botol minuman keras / tuak kosong** *(Dialihkan ke **AI** untuk `SCENE 4`)*
+- [ ] **Kartu sabung ayam yang berserakan** *(Dialihkan ke **AI** untuk `SCENE 4`)*
+- [ ] **Sebatang lilin kecil yang hampir habis** *(Dialihkan ke **AI** untuk `SCENE 4`)*
+- [ ] **Meja kayu reyot & kursi kayu** *(Dialihkan ke **AI** untuk `SCENE 4`)*
+- [x] **Tungku dapur kayu bakar, panci kosong, & spatula kayu** *(PIC: Sikon — `SCENE 5` selesai di-take)* + **Korek api / pemantik** *(PIC: Gus De)*
+- [x] **Bungkusan nasi daun** *(opsional, bila disiapkan untuk `SCENE 5`)*
 
 ---
 
