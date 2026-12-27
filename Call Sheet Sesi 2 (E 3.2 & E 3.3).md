@@ -17,6 +17,11 @@
   - `18.20` → **Pande (`Wayan`)** *selesai!*
   - `19.45` → **Diandra (`Bagus`)**, **Mulia (`Sari`)**, **Gus De (`Patih/Sutradara`)** *ALL WRAP!*
 
+> **⚠️ 3 Pengingat Cepat Sebelum *Roll* (Anti-Keteteran Hari-H):**
+> 1. **Ganti kostum Mulia (`Sari`):** `Blok 3` (pelayan + selendang) → **`Blok 4` (ganti baju desa cerah)** → **`Blok 5` (ganti balik ke pelayan + selendang)**. Jangan sampai selendang ketinggalan di lokasi `Blok 4`!
+> 2. **Titip properti `Pande` sebelum `14.45`:** Jika `Pande` pulang istirahat setelah `Blok 2`, **wajib titip rantai besi + lilin/korek + obor DIY** ke `Gus De`/`Diandra` buat `Blok 3`.
+> 3. **Ayam Putih di `E 3.2 SC 2 & SC 4`:** Cukup akting arah pandang / gestur mengelus (*insert close-up* **`ASSET_E_AYAM_PUTIH_SAKTI.jpeg`** masuk saat editing AI).
+
 ---
 
 ## 1. Peta Final `14` Scene (`Live-Action` vs `AI`)
@@ -203,7 +208,7 @@
 - [ ] **Cek sebelum take:** Keris Bagus **SUDAH DILEPAS**! *(Juga pastikan lepas di `Blok 1`, `Blok 3`, & `E 3.2 SC 7`!)*
 
 ### Blok 5 — Tembok & Lorong Malam (`18.00–19.45`)
-- [ ] **Gulungan lontar bukti** *(PIC: Gus De — `E 3.2 SC 5A`)*
+- [ ] **Gulungan lontar bukti (*pakai cadangan bersih!*)** *(PIC: Gus De — `E 3.2 SC 5A`)*
 - [ ] **Keris pusaka** *(PIC: Diandra — `E 3.2 SC 4 & 6`)*
 - [ ] **Tombak / sarung pedang Patih** *(PIC: Gus De)*
 - [ ] **Rantai besi** *(PIC: Pande — `E 3.2 SC 7`)*
